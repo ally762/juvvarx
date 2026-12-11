@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JUVVA Rx — Personalized Telehealth, Delivered Discreetly</title>
+  <meta name="description" content="JUVVA Rx connects you with licensed providers for personalized weight loss, sexual health, hair loss and anti-aging treatments — shipped discreetly from FDA-regulated pharmacies." />
+  <meta name="theme-color" content="#0a1a3d" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="JUVVA Rx — Your Journey to Wellness Begins Here" />
+  <meta property="og:description" content="Personalized. Transparent. Effective. Online consultations with licensed providers and discreet home delivery." />
+  <meta property="og:image" content="assets/img/og-cover.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="assets/img/hero-poster.jpg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- ========== SVG SPRITE (logo lotus from brand mark) ========== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8C7A4E" />
+        <stop offset=".45" stop-color="#E6D7AC" />
+        <stop offset=".7" stop-color="#AF9C6B" />
+        <stop offset="1" stop-color="#D8C89B" />
+      </linearGradient>
+      <symbol id="lotus" viewBox="82 0 92 81">
+        <path fill="currentColor" pathLength="1" d="M171.6,33.3c-3.8-.1-7.6,0-11.3.6v-13.6c-4.4.5-8.8,1.2-13,2.5h-.2c-4.4-9.1-11.4-16.5-19.3-22.7-7.9,6.1-15,13.6-19.3,22.7h-.2c-4.2-1.2-8.6-2-13-2.4v13.6c-1.5-.1-3-.4-4.5-.5-1.2,0-2.4,0-3.5-.1-2.2,0-4.4,0-6.6.4v3c.1,0,0,.3,0,.4,0,2,0,3.7.3,5.6.7,7.7,2.7,15.4,7.1,21.9,6.7,10,17.8,15,29.8,15.4,2.5,0,5.1-.1,7.6,0-.3-1.8-.8-3.6-1.2-5.4-1.7-9.1-1.6-19.6,1.9-28.3.4-.9.8-1.9,1.2-2.8,0-.1.3-.7.5-.6,1.2,2.3,2.1,4.6,2.8,7,0,0,.1.1.1.1,0,.1,0,.4,0,.6,0,.2,0,.3.1.5,0,.2.2.9.3,1,0,0,0,.1,0,.2.1,1.1.5,2.4.6,3.5,1.1,8.1.1,16.2-1.8,24,3,0,6,.2,9,0,14-.9,25.6-7.9,31.4-20.8,2.1-4.7,3.4-9.5,3.9-14.6.1-.9.3-2,.2-2.9,0,0,0-.1,0-.2,0-.2,0-.4,0-.6,0,0,0-.1,0-.2,0-.4,0-.8,0-1.2,0-.8,0-1.6,0-2.4,0-.1,0-.3,0-.4v-2.9l-3.4-.4ZM148.9,26.6c2.4-.6,4.8-1.2,7.3-1.6v9.7l-5.2,1.4c-.4-3.2-1.1-6.4-2.2-9.4v-.2ZM99.6,25c2.4.4,4.9.9,7.3,1.6v.2c-1,3-1.7,6.2-2.1,9.4l-5.2-1.4v-9.7ZM98.7,69.6c-8.9-6.4-12.6-16.8-13.6-27.4-.1-1.6-.2-3.2-.3-4.7,3.5,0,7,.1,10.5.7,0,2.4,0,4.9,0,7.3,0,2.8-.2,5.8.4,8.5,1.6,7.1,7.9,13.8,13.5,18.1,1.5,1.2,3,2.2,4.6,3.3-5.4-.7-10.7-2.5-15.2-5.7ZM101.8,57.9c-2.6-4.6-2.3-7.3-2.3-12.4,0-2.1,0-4.3,0-6.4l4.9,1.5c0,.5,0,1.1,0,1.6,0,.2,0,.3,0,.5.5,9.6,3.6,18.1,8.7,26.1.4.6.9,1.2,1.2,1.9-4.8-3.5-9.6-7.7-12.6-12.8ZM119.1,65l.4,5.5c-4.7-6.3-8.3-13.6-10-21.3-.2-1-.4-2-.5-3-.1-1.1-.3-2.4-.4-3.5,0-.1,0-.1,0-.2,0,0,.2,0,.3.1,4.4,2.6,8.2,5.8,11,10.2-.7,4-.9,8-.8,12.1ZM121.3,47.6c-1-1.2-2-2.3-3-3.3-.3-.3-1.8-1.6-2-1.7-2.2-1.9-4.8-3.4-7.4-4.7,0-2.1.5-4.3,1-6.4l1.1-3.6c5.7,2.1,11,5.3,15,10-1.7,2.6-3.1,5.4-4.1,8.3-.2.5-.3,1-.5,1.4ZM127.8,33.8c-.5-.5-1-1.1-1.6-1.6-3.6-3.4-8.1-6-12.8-7.7,0,0,0-.1,0-.1-.3,0-.6,0-.9-.3.2-.4.4-.8.6-1.2.3-.6.7-1.2,1.1-1.8,3.6-6,8.3-11.1,13.6-15.6,6.2,5.2,11.7,11.4,15.3,18.7-1,.5-2.1.8-3.1,1.3-4.5,2-8.7,4.8-12.2,8.4ZM129.8,38h0c3.9-4.8,9.3-8,15-10.1,1.1,3.2,2,6.6,2.1,10-4.1,1.9-7.9,4.6-10.9,7.9-.5.5-1,1.3-1.5,1.8,0,0,0,.1-.2,0-1-3.4-2.5-6.7-4.5-9.6ZM136.2,70.5c0-.8,0-1.5.1-2.3,0-1.1.3-2.3.3-3.4.1-3.9-.2-7.9-.9-11.8.1-.4.4-.6.5-1,.2,0,.2-.3.4-.4,0,0,0-.1,0-.1,1.9-2.6,4.3-5,7-6.9.8-.6,2.3-1.6,3.2-2,0,0,.2-.1.3,0-.2,1.3-.2,2.5-.4,3.8-.2,1.1-.4,2.4-.7,3.5-1.7,7.5-5.4,14.5-9.9,20.6ZM143.6,67c3.1-5.2,5.8-11.7,6.9-17.7.1-.7.4-1.8.3-2.4.3-1.2.3-2.4.4-3.6,0-.2.1-.3.1-.5,0-.7,0-1.4,0-2.2,1.6-.6,3.1-1.1,4.8-1.5h.1c0,2.5,0,4.9,0,7.2,0,2.1.2,4.5-.2,6.6-1.4,6.5-8.4,13.3-13.6,17.1-.3.2-.7.4-1,.7.7-1.3,1.5-2.5,2.3-3.7ZM146.4,74.5c-1.5.4-3.1.7-4.6.9,6.7-4.5,13.3-10,16.8-17.4,2-4.3,1.8-7.1,1.8-11.6,0-2.7,0-5.4,0-8.1,3.5-.6,7-.8,10.5-.7,0,.6,0,1.2,0,1.8,0,0,0,.2,0,.3,0,0,0,.2,0,.4,0,.2,0,.8,0,.9,0,0,0,.2,0,.3,0,.2,0,.3,0,.5,0,0,0,.2,0,.3-1.4,15.5-8.3,28.5-24.2,32.6Z"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="arrow-up-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9"/></symbol>
+      <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ========== PRELOADER ========== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__panel loader__panel--top"></div>
+    <div class="loader__panel loader__panel--bottom"></div>
+    <div class="loader__inner">
+      <svg class="loader__lotus" viewBox="0 0 92 81">
+        <use href="#lotus" />
+      </svg>
+      <div class="loader__brand">
+        <span class="loader__word"><span>J</span><span>u</span><span>v</span><span>v</span><span>a</span></span><span class="loader__rx">Rx</span>
+      </div>
+      <div class="loader__tagline">Personalized &nbsp;·&nbsp; Transparent &nbsp;·&nbsp; Effective</div>
+    </div>
+    <div class="loader__count"><span id="loaderCount">000</span><sup>%</sup></div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+  </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label">View</span></div></div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="header__bar">
+      <a href="index.html" class="header__logo" aria-label="JUVVA Rx home">
+        <img src="assets/img/logo-juvva-new1.png" alt="JUVVA Rx" width="200" height="47" />
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <span class="nav__pill" aria-hidden="true"></span>
+        <a href="#treatments" class="nav__link">Treatments</a>
+        <a href="#process" class="nav__link">How it works</a>
+        <a href="#providers" class="nav__link">Providers</a>
+        <a href="#reviews" class="nav__link">Reviews</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="https://patient.juvvarx.com/login" class="header__login" target="_blank" rel="noopener">
+          <span class="header__login-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+          <span>Patient Login</span>
+        </a>
+        <a href="https://juvvarx.com/book-appointment/" class="btn btn--gold btn--sm magnetic" target="_blank" rel="noopener">
+          <span class="btn__text" data-text="Start Consultation">Start Consultation</span>
+          <span class="btn__icon"><svg><use href="#arrow-up-right"/></svg></span>
+        </a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="header__progress"><span id="scrollProgress"></span></div>
+  </header>
+
+  <!-- ========== FULLSCREEN MENU ========== -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__bg"></div>
+    <div class="menu__inner container">
+      <div class="menu__col">
+        <span class="eyebrow eyebrow--light">Navigate</span>
+        <ul class="menu__list">
+          <li><a href="#treatments" data-img="assets/img/weightloss.jpg"><i>01</i>Treatments</a></li>
+          <li><a href="#process" data-img="assets/img/smiling-female-doctor.webp"><i>02</i>How it works</a></li>
+          <li><a href="#providers" data-img="assets/img/two-doctors-crossing-arms-smiling.webp"><i>03</i>Providers</a></li>
+          <li><a href="#reviews" data-img="assets/img/better-intimacy3.jpg"><i>04</i>Reviews</a></li>
+          <li><a href="#faq" data-img="assets/img/antiaging.jpg"><i>05</i>FAQ</a></li>
+        </ul>
+      </div>
+      <div class="menu__col menu__col--side">
+        <div class="menu__preview"><img src="assets/img/weightloss.jpg" alt="" id="menuPreview" /></div>
+        <div class="menu__contact">
+          <span class="eyebrow eyebrow--light">Get in touch</span>
+          <a href="mailto:careteam@juvvarx.com">careteam@juvvarx.com</a>
+          <p>7901 4th St N, STE 300<br />St. Petersburg, FL 33702</p>
+          <a href="https://juvvarx.com/book-appointment/" class="btn btn--gold" target="_blank" rel="noopener"><span class="btn__text" data-text="Start Consultation">Start Consultation</span><span class="btn__icon"><svg><use href="#arrow-up-right"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="smooth">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="top">
+      <div class="hero__media">
+        <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg">
+          <source src="assets/video/wellness.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__shade"></div>
+        <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__grid container">
+        <div class="hero__content">
+          <div class="hero__eyebrow reveal-up">
+            <span class="dot-pulse"></span>
+            Licensed providers &nbsp;·&nbsp; FDA-regulated pharmacies
+          </div>
+          <h1 class="hero__title" aria-label="Your journey to wellness begins here.">
+            <span class="line"><span class="word">Your</span> <span class="word">journey</span> <span class="word">to</span></span>
+            <span class="line"><em class="word gold-text">wellness</em> <span class="word">begins</span></span>
+            <span class="line"><span class="word">here.</span></span>
+          </h1>
+          <p class="hero__sub reveal-up">Personalized treatments for weight loss, intimacy, hair and healthy aging — reviewed by a licensed clinician and delivered discreetly to your door.</p>
+          <div class="hero__ctas reveal-up">
+            <a href="https://juvvarx.com/book-appointment/" class="btn btn--gold btn--lg magnetic" target="_blank" rel="noopener">
+              <span class="btn__text" data-text="Start Free Assessment">Start Free Assessment</span>
+              <span class="btn__icon"><svg><use href="#arrow-up-right"/></svg></span>
+            </a>
+            <a href="#treatments" class="btn btn--ghost btn--lg">
+              <span class="btn__play"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="btn__text" data-text="Explore Treatments">Explore Treatments</span>
+            </a>
+          </div>
+          <div class="hero__trust reveal-up">
+            <div class="hero__avatars">
+              <img src="assets/img/dr-suleiman.png" alt="" />
+              <img src="assets/img/dr-nakamura.png" alt="" />
+              <img src="assets/img/dr-thapa.png" alt="" />
+              <img src="assets/img/dr-hridayesh.png" alt="" />
+            </div>
+            <div>
+              <div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+              <span>Rated 5.0 by patients nationwide</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero__aside reveal-up">
+          <div class="now-card" id="nowCard">
+            <div class="now-card__top">
+              <span class="now-card__label">Now viewing</span>
+              <span class="now-card__idx"><b id="nowIdx">01</b>/04</span>
+            </div>
+            <div class="now-card__title" id="nowTitle">Weight Loss</div>
+            <div class="now-card__tag" id="nowTag">Your path to a healthier you</div>
+            <div class="now-card__progress"><span id="videoProgress"></span></div>
+          </div>
+          <div class="badge-rotate" aria-hidden="true">
+            <svg viewBox="0 0 200 200" class="badge-rotate__text">
+              <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+              <text><textPath href="#circlePath" textLength="486" lengthAdjust="spacing">PERSONALIZED · TRANSPARENT · EFFECTIVE · DISCREET ·</textPath></text>
+            </svg>
+            <svg class="badge-rotate__lotus" viewBox="0 0 92 81"><use href="#lotus" /></svg>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero__stats container">
+        <div class="stat">
+          <div class="stat__num"><span class="count" data-to="2" data-prefix="1–">0</span><small>days</small></div>
+          <div class="stat__label">Average provider review</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="count" data-to="5" data-prefix="3–">0</span><small>days</small></div>
+          <div class="stat__label">Discreet delivery after approval</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="count" data-to="100">0</span><small>%</small></div>
+          <div class="stat__label">FDA-regulated partner pharmacies</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="count" data-to="0" data-from="9">0</span><small>hidden fees</small></div>
+          <div class="stat__label">No subscriptions. No surprises.</div>
+        </div>
+      </div>
+
+      <a href="#intro" class="hero__scroll" aria-label="Scroll down">
+        <span>Scroll</span><i></i>
+      </a>
+    </section>
+
+    <!-- ========== MARQUEE ========== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Personalized</span><svg><use href="#lotus"/></svg>
+        <span>Transparent</span><svg><use href="#lotus"/></svg>
+        <span>Effective</span><svg><use href="#lotus"/></svg>
+        <span>Discreet Delivery</span><svg><use href="#lotus"/></svg>
+        <span>Licensed Providers</span><svg><use href="#lotus"/></svg>
+        <span>Personalized</span><svg><use href="#lotus"/></svg>
+        <span>Transparent</span><svg><use href="#lotus"/></svg>
+        <span>Effective</span><svg><use href="#lotus"/></svg>
+        <span>Discreet Delivery</span><svg><use href="#lotus"/></svg>
+        <span>Licensed Providers</span><svg><use href="#lotus"/></svg>
+      </div>
+    </div>
+
+    <!-- ========== INTRO STATEMENT ========== -->
+    <section class="intro section" id="intro">
+      <div class="container intro__grid">
+        <div class="intro__side">
+          <span class="eyebrow">( About JUVVA Rx )</span>
+          <div class="intro__seal">
+            <svg viewBox="0 0 92 81"><use href="#lotus"/></svg>
+          </div>
+        </div>
+        <div class="intro__main">
+          <p class="intro__statement" data-split-words>
+            We combine <em>expertise</em> and <em>care</em> to bring you treatments that truly make a difference — personalized to your body, transparent in price, and delivered to your door.
+          </p>
+          <div class="intro__foot">
+            <a href="https://juvvarx.com/about/" class="link-arrow" target="_blank" rel="noopener">
+              <span>Our story</span><svg><use href="#arrow"/></svg>
+            </a>
+            <div class="intro__pills">
+              <span>U.S.-licensed clinicians</span>
+              <span>Secure online visits</span>
+              <span>No insurance needed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TREATMENTS ========== -->
+    <section class="treatments section" id="treatments">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">( 01 — Treatments )</span>
+            <h2 class="section-title" data-split-lines>Care designed around <em>how you want to feel.</em></h2>
+          </div>
+          <p class="section-lead reveal-up">Four focused programs, each guided by a licensed provider and built from medications dispensed by trusted U.S. pharmacies.</p>
+        </div>
+
+        <div class="t-panels" id="tPanels">
+          <article class="t-panel is-active" data-cursor="Explore">
+            <img src="assets/img/weightloss.jpg" alt="Woman stepping on a scale after a workout" loading="lazy" />
+            <div class="t-panel__shade"></div>
+            <div class="t-panel__num">01</div>
+            <div class="t-panel__vertical">Weight Loss</div>
+            <div class="t-panel__body">
+              <span class="t-panel__kicker">Weight Loss</span>
+              <h3>Your path to a <em>healthier you</em></h3>
+              <ul>
+                <li>Tirzepatide / Methylcobalamin</li>
+                <li>Tirzepatide / Niacinamide</li>
+                <li>Metformin</li>
+              </ul>
+              <a href="https://juvvarx.com/weight-loss/" class="t-panel__link" target="_blank" rel="noopener">Explore program <svg><use href="#arrow-up-right"/></svg></a>
+            </div>
+          </article>
+          <article class="t-panel" data-cursor="Explore">
+            <img src="assets/img/better-intimacy3.jpg" alt="Couple embracing closely" loading="lazy" />
+            <div class="t-panel__shade"></div>
+            <div class="t-panel__num">02</div>
+            <div class="t-panel__vertical">Better Intimacy</div>
+            <div class="t-panel__body">
+              <span class="t-panel__kicker">Sexual Health</span>
+              <h3>Reconnect with <em>confidence</em></h3>
+              <ul>
+                <li>Sildenafil &amp; Tadalafil</li>
+                <li>Tadalafil / Oxytocin Troche</li>
+                <li>Trimix</li>
+              </ul>
+              <a href="https://juvvarx.com/mens-sexual-health/" class="t-panel__link" target="_blank" rel="noopener">Explore program <svg><use href="#arrow-up-right"/></svg></a>
+            </div>
+          </article>
+          <article class="t-panel" data-cursor="Explore">
+            <img src="assets/img/antiaging.jpg" alt="Smiling woman with radiant skin" loading="lazy" />
+            <div class="t-panel__shade"></div>
+            <div class="t-panel__num">03</div>
+            <div class="t-panel__vertical">Anti-Aging</div>
+            <div class="t-panel__body">
+              <span class="t-panel__kicker">Anti-Aging</span>
+              <h3>Defy time, <em>embrace life</em></h3>
+              <ul>
+                <li>Glutathione</li>
+                <li>Peptide therapies</li>
+                <li>Provider-guided plans</li>
+              </ul>
+              <a href="https://juvvarx.com/peptides/" class="t-panel__link" target="_blank" rel="noopener">Explore program <svg><use href="#arrow-up-right"/></svg></a>
+            </div>
+          </article>
+          <article class="t-panel" data-cursor="Explore">
+            <img src="assets/img/hairloss2.jpg" alt="Man checking his hairline in the mirror" loading="lazy" />
+            <div class="t-panel__shade"></div>
+            <div class="t-panel__num">04</div>
+            <div class="t-panel__vertical">Hair Loss</div>
+            <div class="t-panel__body">
+              <span class="t-panel__kicker">Hair Loss</span>
+              <h3>Hello, <em>gorgeous hair!</em></h3>
+              <ul>
+                <li>Finasteride / Minoxidil</li>
+                <li>Biotin · Vitamin D3 · K2</li>
+                <li>All-in-one formula</li>
+              </ul>
+              <a href="https://juvvarx.com/hair-loss/" class="t-panel__link" target="_blank" rel="noopener">Explore program <svg><use href="#arrow-up-right"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRODUCTS ========== -->
+    <section class="products section" id="products">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">( 02 — Top Products )</span>
+          <h2 class="section-title" data-split-lines>Most-prescribed, <em>thoughtfully compounded.</em></h2>
+        </div>
+
+        <div class="p-grid">
+          <article class="p-card tilt reveal-card">
+            <div class="p-card__stage">
+              <span class="p-card__form">Vial</span>
+              <div class="p-card__halo"></div>
+              <img src="assets/img/tirzepatide-m.webp" alt="Tirzepatide / Methylcobalamin vial" loading="lazy" />
+            </div>
+            <div class="p-card__info">
+              <span class="p-card__cat">Weight Loss</span>
+              <h3>Tirzepatide / Methylcobalamin</h3>
+              <a href="https://juvvarx.com/product/tirzepatide-methylcobalamin/" class="p-card__btn" target="_blank" rel="noopener" aria-label="Learn more about Tirzepatide / Methylcobalamin"><svg><use href="#arrow-up-right"/></svg></a>
+            </div>
+          </article>
+          <article class="p-card tilt reveal-card">
+            <div class="p-card__stage">
+              <span class="p-card__form">Capsule</span>
+              <div class="p-card__halo"></div>
+              <img src="assets/img/tadalafil-sildenafil-capsules.webp" alt="Tadalafil / Sildenafil capsules" loading="lazy" />
+            </div>
+            <div class="p-card__info">
+              <span class="p-card__cat">Sexual Health</span>
+              <h3>Tadalafil / Sildenafil</h3>
+              <a href="https://juvvarx.com/product/tadalafil-sildenafil/" class="p-card__btn" target="_blank" rel="noopener" aria-label="Learn more about Tadalafil / Sildenafil"><svg><use href="#arrow-up-right"/></svg></a>
+            </div>
+          </article>
+          <article class="p-card tilt reveal-card">
+            <div class="p-card__stage">
+              <span class="p-card__form">Troche</span>
+              <div class="p-card__halo"></div>
+              <img src="assets/img/tadalafil-oxytocin.webp" alt="Tadalafil / Oxytocin troches box" loading="lazy" />
+            </div>
+            <div class="p-card__info">
+              <span class="p-card__cat">Sexual Health</span>
+              <h3>Tadalafil / Oxytocin</h3>
+              <a href="https://juvvarx.com/product/tadalafil-oxytocin/" class="p-card__btn" target="_blank" rel="noopener" aria-label="Learn more about Tadalafil / Oxytocin"><svg><use href="#arrow-up-right"/></svg></a>
+            </div>
+          </article>
+          <article class="p-card tilt reveal-card">
+            <div class="p-card__stage">
+              <span class="p-card__form">Vial</span>
+              <div class="p-card__halo"></div>
+              <img src="assets/img/glutathione-vial-1.webp" alt="Glutathione vial" loading="lazy" />
+            </div>
+            <div class="p-card__info">
+              <span class="p-card__cat">Anti-Aging</span>
+              <h3>Glutathione</h3>
+              <a href="https://juvvarx.com/product/glutathione/" class="p-card__btn" target="_blank" rel="noopener" aria-label="Learn more about Glutathione"><svg><use href="#arrow-up-right"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROCESS ========== -->
+    <section class="process section" id="process">
+      <div class="container process__grid">
+        <div class="process__sticky">
+          <span class="eyebrow">( 03 — Why choose us )</span>
+          <h2 class="section-title" data-split-lines>More than care. <em>We are your health ally.</em></h2>
+          <div class="process__visual">
+            <img src="assets/img/smiling-female-doctor.webp" alt="Smiling licensed provider" class="process__img is-active" data-step="0" loading="lazy" />
+            <img src="assets/img/two-doctors-crossing-arms-smiling.webp" alt="Two providers smiling" class="process__img" data-step="1" loading="lazy" />
+            <img src="assets/img/tirzepatide-m.webp" alt="Medication vial" class="process__img process__img--product" data-step="2" loading="lazy" />
+            <div class="process__chip">
+              <svg><use href="#check"/></svg>
+              <span id="processChip">Free online assessment</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="process__steps">
+          <div class="process__line"><span id="processLine"></span></div>
+          <div class="step" data-step="0">
+            <div class="step__num">01</div>
+            <div class="step__body">
+              <span class="step__time">≈ 5 minutes</span>
+              <h3>Complete a quick health quiz</h3>
+              <p>Start with a no-cost online assessment covering your goals, symptoms and medical history — private, secure and simple.</p>
+            </div>
+          </div>
+          <div class="step" data-step="1">
+            <div class="step__num">02</div>
+            <div class="step__body">
+              <span class="step__time">1–2 business days</span>
+              <h3>Connect with a certified provider</h3>
+              <p>A licensed clinician in your state reviews your information and determines the right personalized treatment plan for you.</p>
+            </div>
+          </div>
+          <div class="step" data-step="2">
+            <div class="step__num">03</div>
+            <div class="step__body">
+              <span class="step__time">3–5 business days</span>
+              <h3>Get medications shipped securely</h3>
+              <p>If prescribed, your treatment is dispensed through FDA-regulated partner pharmacies and delivered discreetly to your door.</p>
+            </div>
+          </div>
+          <a href="https://juvvarx.com/book-appointment/" class="btn btn--navy btn--lg magnetic" target="_blank" rel="noopener">
+            <span class="btn__text" data-text="Start Consultation">Start Consultation</span>
+            <span class="btn__icon"><svg><use href="#arrow-up-right"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SCIENCE / THREE.JS HELIX ========== -->
+    <section class="science" id="science">
+      <canvas class="science__canvas" id="helixCanvas" aria-hidden="true"></canvas>
+      <div class="science__glow"></div>
+      <div class="container science__grid">
+        <div class="science__head">
+          <span class="eyebrow eyebrow--light">( 04 — The JUVVA Standard )</span>
+          <h2 class="section-title section-title--light" data-split-lines>Clinical precision, <em>human warmth.</em></h2>
+          <p class="section-lead section-lead--light reveal-up">Every plan is personal. Every medication is traceable. Every step is transparent — so you can focus on feeling like yourself again.</p>
+        </div>
+        <div class="science__features">
+          <div class="feature reveal-up">
+            <span class="feature__icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.4-3 8.3-7 9.5-4-1.2-7-5.1-7-9.5V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h4>FDA-regulated pharmacies</h4>
+            <p>U.S.-licensed partners with certified pharmacists — authentic and safe.</p>
+          </div>
+          <div class="feature reveal-up">
+            <span class="feature__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+            <h4>Licensed in your state</h4>
+            <p>Real clinicians review every intake before anything is prescribed.</p>
+          </div>
+          <div class="feature reveal-up">
+            <span class="feature__icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.5 10h17" stroke="currentColor" stroke-width="1.4"/><path d="M7 14.5h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+            <h4>Transparent pricing</h4>
+            <p>Consultation and medication included. No subscriptions, no insurance paperwork.</p>
+          </div>
+          <div class="feature reveal-up">
+            <span class="feature__icon"><svg viewBox="0 0 24 24"><path d="M3.5 8.5L12 4l8.5 4.5v7L12 20l-8.5-4.5z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M3.5 8.5L12 13l8.5-4.5M12 13v7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+            <h4>Discreet delivery</h4>
+            <p>Plain, secure packaging shipped straight to your door.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROVIDERS ========== -->
+    <section class="providers section" id="providers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">( 05 — Our Providers )</span>
+            <h2 class="section-title" data-split-lines>Meet our <em>certified doctors.</em></h2>
+          </div>
+          <a href="https://juvvarx.com/your-juvva-rx-providers/" class="link-arrow reveal-up" target="_blank" rel="noopener"><span>View all providers</span><svg><use href="#arrow"/></svg></a>
+        </div>
+
+        <div class="doc-grid">
+          <article class="doc reveal-card" data-cursor="Meet">
+            <div class="doc__frame">
+              <img src="assets/img/dr-suleiman.png" alt="Annabelle Suleiman, FNP" loading="lazy" />
+              <span class="doc__badge"><svg><use href="#check"/></svg> Verified</span>
+            </div>
+            <div class="doc__meta"><h3>Annabelle Suleiman</h3><span>FNP · Family Nurse Practitioner</span></div>
+          </article>
+          <article class="doc reveal-card" data-cursor="Meet">
+            <div class="doc__frame">
+              <img src="assets/img/dr-nakamura.png" alt="Takashi Nakamura, MD" loading="lazy" />
+              <span class="doc__badge"><svg><use href="#check"/></svg> Verified</span>
+            </div>
+            <div class="doc__meta"><h3>Takashi Nakamura</h3><span>MD · Medical Doctor</span></div>
+          </article>
+          <article class="doc reveal-card" data-cursor="Meet">
+            <div class="doc__frame">
+              <img src="assets/img/dr-thapa.png" alt="Nita Thapa, MD" loading="lazy" />
+              <span class="doc__badge"><svg><use href="#check"/></svg> Verified</span>
+            </div>
+            <div class="doc__meta"><h3>Nita Thapa</h3><span>MD · Medical Doctor</span></div>
+          </article>
+          <article class="doc reveal-card" data-cursor="Meet">
+            <div class="doc__frame">
+              <img src="assets/img/dr-hridayesh.png" alt="Nat Hridayesh, MD" loading="lazy" />
+              <span class="doc__badge"><svg><use href="#check"/></svg> Verified</span>
+            </div>
+            <div class="doc__meta"><h3>Nat Hridayesh</h3><span>MD · Medical Doctor</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== REVIEWS ========== -->
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">( 06 — Patient Reviews )</span>
+          <h2 class="section-title" data-split-lines>Real people. <em>Real results.</em></h2>
+          <div class="reviews__score reveal-up">
+            <span class="reviews__big">5.0</span>
+            <div>
+              <div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+              <span>Average patient rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="r-rows">
+        <div class="r-row" data-dir="left">
+          <div class="r-track">
+            <figure class="r-card"><div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>“I love how convenient Juvva Rx is! I completed my intake form, got my prescription, and had my meds shipped right to my door — all within a few days. Their team was super responsive.”</blockquote><figcaption><span class="r-av">ER</span><b>Emily R.</b><i>Texas</i></figcaption></figure>
+            <figure class="r-card"><div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>“I’ve struggled to find a telehealth service that actually listens and customizes treatment. Juvva Rx made the whole process easy — from the online visit to having my prescription delivered. I feel better than I have in years!”</blockquote><figcaption><span class="r-av">SM</span><b>Sarah M.</b><i>Georgia</i></figcaption></figure>
+            <figure class="r-card"><div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>“The process was quick, professional, and personal. The intake form was easy to complete, the provider clearly reviewed my information, and my medication arrived on time. I’ve already seen great results.”</blockquote><figcaption><span class="r-av">JL</span><b>Jason L.</b><i>Florida</i></figcaption></figure>
+          </div>
+        </div>
+        <div class="r-row" data-dir="right">
+          <div class="r-track">
+            <figure class="r-card r-card--navy"><div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>“As someone who was skeptical about online healthcare, Juvva Rx exceeded my expectations. The process was private, professional, and effective. Highly recommend!”</blockquote><figcaption><span class="r-av">AT</span><b>Amanda T.</b><i>Illinois</i></figcaption></figure>
+            <figure class="r-card"><div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><blockquote>“Everything went smoothly from start to finish. The process was simple, the care team was amazing, and they followed up to make sure I was doing well.”</blockquote><figcaption><span class="r-av">MP</span><b>Michael P.</b><i>California</i></figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="partners reveal-up">
+          <span class="partners__label">We work exclusively with<br /><b>FDA-regulated pharmacies</b></span>
+          <div class="partners__logos">
+            <img src="assets/img/epiq-scripts.png" alt="Epiq Scripts" loading="lazy" />
+            <img src="assets/img/gogomeds.png" alt="GoGoMeds" loading="lazy" />
+            <img src="assets/img/striverx.png" alt="StriveRx" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq section" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__side">
+          <span class="eyebrow">( 07 — FAQ )</span>
+          <h2 class="section-title" data-split-lines>Questions, <em>answered.</em></h2>
+          <div class="help-card reveal-up">
+            <img src="assets/img/two-doctors-crossing-arms-smiling.webp" alt="" loading="lazy" />
+            <div class="help-card__body">
+              <h4>Still have questions?</h4>
+              <p>Our care team is here to help, every step of the way.</p>
+              <a href="mailto:careteam@juvvarx.com" class="link-arrow link-arrow--light"><span>careteam@juvvarx.com</span><svg><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__list">
+          <details class="qa" open>
+            <summary><span class="qa__n">01</span><span class="qa__q">What is Juvva Rx?</span><span class="qa__plus"></span></summary>
+            <div class="qa__a"><p>Juvva Rx is a telehealth service that connects patients with licensed medical providers for quick and convenient online consultations. Once approved, your prescription is filled and shipped directly to your door through one of our trusted partner pharmacies.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span class="qa__n">02</span><span class="qa__q">How does the Juvva Rx process work?</span><span class="qa__plus"></span></summary>
+            <div class="qa__a"><p>Complete an online intake form sharing details about your health and goals. A licensed provider reviews your information to determine whether treatment is safe and appropriate. If approved, your prescription is processed and shipped discreetly to your home.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span class="qa__n">03</span><span class="qa__q">Are prescriptions and medications included in my purchase?</span><span class="qa__plus"></span></summary>
+            <div class="qa__a"><p>Yes. Your purchase includes both the provider consultation and the prescribed medication if approved. There are no hidden fees or ongoing commitments.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span class="qa__n">04</span><span class="qa__q">Do you offer subscriptions?</span><span class="qa__plus"></span></summary>
+            <div class="qa__a"><p>No. You only pay for the treatment and medication you need, when you need it — no recurring charges or automatic renewals.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span class="qa__n">05</span><span class="qa__q">How long does it take to receive my medication?</span><span class="qa__plus"></span></summary>
+            <div class="qa__a"><p>Most reviews are completed within 1–2 business days, and medications typically arrive within 3–5 business days after approval.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span class="qa__n">06</span><span class="qa__q">Does Juvva Rx accept insurance?</span><span class="qa__plus"></span></summary>
+            <div class="qa__a"><p>No. We provide affordable, transparent pricing for all treatments — no insurance paperwork or hidden costs.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span class="qa__n">07</span><span class="qa__q">Are Juvva Rx partner pharmacies FDA-regulated?</span><span class="qa__plus"></span></summary>
+            <div class="qa__a"><p>Yes. All partner pharmacies are U.S.-licensed and FDA-regulated, ensuring your medication is safe, authentic, and dispensed by certified pharmacists.</p></div>
+          </details>
+          <details class="qa">
+            <summary><span class="qa__n">08</span><span class="qa__q">What happens if I’m not approved for treatment?</span><span class="qa__plus"></span></summary>
+            <div class="qa__a"><p>If your provider determines that treatment isn’t suitable for you, you’ll be notified and won’t be charged for the medication. When appropriate, alternative options may be recommended.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta" id="cta">
+      <div class="container">
+        <div class="cta__box">
+          <img src="assets/img/doctors-smiling-hero-image-md.webp" alt="" class="cta__bg" loading="lazy" />
+          <div class="cta__shade"></div>
+          <svg class="cta__lotus" viewBox="0 0 92 81"><use href="#lotus"/></svg>
+          <div class="cta__content">
+            <span class="eyebrow eyebrow--light">( Begin today )</span>
+            <h2 class="cta__title" data-split-lines>Ready for a simpler approach <em>to your health?</em></h2>
+            <p>Start your online consultation today and experience personalized care and convenient medication — all in one secure place.</p>
+            <div class="cta__actions">
+              <a href="https://juvvarx.com/book-appointment/" class="btn btn--gold btn--lg magnetic" target="_blank" rel="noopener">
+                <span class="btn__text" data-text="Get Started">Get Started</span>
+                <span class="btn__icon"><svg><use href="#arrow-up-right"/></svg></span>
+              </a>
+              <span class="cta__note"><svg><use href="#check"/></svg> Free assessment · No commitment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/img/juvva-rx-logo-white.svg" alt="JUVVA Rx" class="footer__logo" />
+          <p>We provide personalized treatment plans tailored to your unique needs, all accessible through a secure, easy-to-use platform.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/share/1BERHmPZ4V/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a>
+            <a href="https://www.instagram.com/juvvarx" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__cols">
+          <div>
+            <h5>Treatments</h5>
+            <a href="https://juvvarx.com/weight-loss/" target="_blank" rel="noopener">Weight Loss</a>
+            <a href="https://juvvarx.com/mens-sexual-health/" target="_blank" rel="noopener">Sexual Health</a>
+            <a href="https://juvvarx.com/hair-loss/" target="_blank" rel="noopener">Hair Loss</a>
+            <a href="https://juvvarx.com/peptides/" target="_blank" rel="noopener">Anti-Aging</a>
+          </div>
+          <div>
+            <h5>Company</h5>
+            <a href="#top">Home</a>
+            <a href="https://juvvarx.com/services/" target="_blank" rel="noopener">Services</a>
+            <a href="#providers">Providers</a>
+            <a href="https://juvvarx.com/about/" target="_blank" rel="noopener">About Us</a>
+            <a href="https://juvvarx.com/contact/" target="_blank" rel="noopener">Contact Us</a>
+          </div>
+          <div>
+            <h5>Get in touch</h5>
+            <a href="mailto:careteam@juvvarx.com">careteam@juvvarx.com</a>
+            <a href="https://maps.app.goo.gl/aKouZWs27kvcVJig7" target="_blank" rel="noopener">7901 4th St N, STE 300<br />St. Petersburg, FL 33702</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__word" aria-hidden="true">
+        <span>Juvva</span><em>Rx</em>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> JUVVA Rx. All rights reserved.</span>
+        <div class="footer__legal">
+          <a href="https://juvvarx.com/consumer-health-data-privacy-policy/" target="_blank" rel="noopener">Consumer Health Data Privacy</a>
+          <a href="https://juvvarx.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+          <a href="https://juvvarx.com/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a>
+        </div>
+        <a href="#top" class="to-top" aria-label="Back to top">
+          <svg viewBox="0 0 44 44" class="to-top__ring"><circle cx="22" cy="22" r="20" /><circle cx="22" cy="22" r="20" id="toTopRing" /></svg>
+          <svg viewBox="0 0 24 24" class="to-top__arrow"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="assets/js/three-scenes.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
